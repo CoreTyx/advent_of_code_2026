@@ -1,8 +1,8 @@
+#![allow(dead_code)]
 use std::fs::File;
 use std::io::{BufRead, BufReader, Seek, SeekFrom};
 use std::collections::{BTreeMap, HashMap};
 
-#[warn(unused)]
 pub fn day_1_part_1(fd: &File) -> i32 {
     let reader = BufReader::new(fd);
 
@@ -32,7 +32,7 @@ pub fn day_1_part_1(fd: &File) -> i32 {
 
 }
 
-#[warn(unused)]
+
 pub fn day_1_part_2(fd: &File) -> i32 {
     let reader = BufReader::new(fd);
 
@@ -63,7 +63,7 @@ pub fn day_1_part_2(fd: &File) -> i32 {
 }
 
 
-#[warn(unused)]
+
 pub fn day_2_part_1(fd: &File) -> u32 {
     
     let scores: HashMap<char, i32> = HashMap::from([
@@ -99,7 +99,7 @@ pub fn day_2_part_1(fd: &File) -> u32 {
 
 }
 
-#[warn(unused)]
+
 pub fn day_2_part_2(fd: &File) -> u32 {
 
     let reader = BufReader::new(fd);
